@@ -1,0 +1,63 @@
+.skills-section {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 1100px;
+  margin: auto;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafc;
+}
+
+.skills-title {
+  font-size: 2.3rem;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.skills-subtitle {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.skill-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.skill-icon {
+  font-size: 2rem;
+  color: #0078ff;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.skill-card h3 {
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .skills-title {
+    font-size: 2rem;
+  }
+
+  .skill-card {
+    padding: 20px 15px;
+  }
+}

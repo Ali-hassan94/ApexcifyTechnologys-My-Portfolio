@@ -1,0 +1,230 @@
+/* ✨ Home Page Modern Design with Animations */
+.home {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #eef2f7 100%);
+  overflow: hidden;
+}
+
+.intro {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.hd {
+  font-size: 2.5rem;
+  color: #111;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.intro h2 {
+  color: #0078ff;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  animation: slideIn 1.2s ease forwards;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 30px;
+  animation: fadeUp 1.3s ease forwards;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background: #0078ff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #005fcc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 120, 255, 0.3);
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #0078ff;
+  color: #0078ff;
+}
+
+.btn.outline:hover {
+  background: #0078ff;
+  color: #fff;
+}
+
+/* Profile Image Animation */
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 250px;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+.profile-img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(0, 120, 255, 0.25);
+}
+
+/* ✨ Explore More Section */
+.features {
+  text-align: center;
+  padding: 80px 8%;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  color: #111;
+  margin-bottom: 50px;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #0078ff;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.feature-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  width: 290px;
+  text-align: center;
+  transition: all 0.4s ease;
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeUp 1s ease forwards;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.feature-card h3 {
+  color: #0078ff;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.feature-card p {
+  color: #555;
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.card-btn {
+  text-decoration: none;
+  color: #0078ff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.card-btn:hover {
+  color: #005fcc;
+}
+
+/* 🌐 Responsive */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 40px 5%;
+  }
+
+  .profile-img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+  }
+
+  .hd {
+    font-size: 2rem;
+  }
+
+  .intro h2 {
+    font-size: 1.3rem;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+}
+
+/* ✨ Keyframes */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

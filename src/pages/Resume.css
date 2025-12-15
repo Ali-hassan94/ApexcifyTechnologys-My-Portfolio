@@ -1,0 +1,45 @@
+/* Resume.css */
+.resume-container {
+  padding: 40px;
+  text-align: center;
+  background-color: #000;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.resume-title {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.resume-download-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 12px 24px;
+  background-color: #ffd700;
+  color: #000;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.resume-download-btn:hover {
+  background-color: #ffcc00;
+  transform: translateY(-2px);
+}
+
+.resume-viewer {
+  height: 80vh;
+  margin-top: 20px;
+}
+
+.resume-iframe {
+  width: 85%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
